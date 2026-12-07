@@ -28,3 +28,37 @@ tools:
     sources:
       - url: https://www.infomaniak.com/en/hosting/web-hosting
         verified: 2026-07-06
+
+  - name: Alplink
+    categories: [web-analytics]
+    url: https://alplink.eu/
+    hq: Tallinn, Estonia
+    flag: "🇪🇪"
+    license: Proprietary (runs open-source apps)
+    hosting: cloud
+    data_residency: >
+      Each customer app runs on a virtual machine of its own at Hetzner in
+      Germany or Finland; backups stay in the EU. Cloudflare (US) sits in front
+      for DNS and DDoS protection, listed in its sub-processors.
+    free_tier: "—"
+    paid_from: Managed WordPress €24.90/month; Managed Odoo €39.90/month flat; Managed Matomo €89/month flat (before VAT).
+    best_for: Small and mid-size EU companies that want WordPress, Odoo Community or Matomo run for them on EU servers at a flat price.
+    notes: >
+      Managed hosting of open-source business apps (WordPress, Odoo Community,
+      Matomo) with backups, updates and migration done by its engineers. Flat
+      prices: Odoo does not charge per user, Matomo does not charge per hit.
+      Premium Matomo plugins and Odoo Enterprise apps are not included.
+    links:
+      - {label: Pricing, url: https://alplink.eu/pricing/}
+      - {label: Sub-processors, url: https://dash.alplink.eu/legal/sub-processors}
+    alternative_to:
+      - WP Engine
+      - Kinsta
+      - Google Analytics
+    sources:
+      - url: https://alplink.eu/pricing/
+        verified: 2026-12-07
+      - url: https://alplink.eu/transparency/
+        verified: 2026-12-07
+      - url: https://dash.alplink.eu/legal/sub-processors
+        verified: 2026-12-07
